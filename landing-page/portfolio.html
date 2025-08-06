@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bhuvanesh Paruchuri | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f6f8fa; color: #222; }
+    header { background: #1a237e; color: #fff; padding: 2rem 1rem; text-align: center; }
+    .tagline { font-size: 1.1rem; margin-top: 0.5rem; }
+    section { max-width: 900px; margin: 2rem auto; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px #e5e9f0; padding: 2rem 1.5rem; }
+    h2 { color: #283593; margin-top: 0; }
+    .profile-img { float: left; width: 120px; height: 120px; border-radius: 50%; margin-right: 2rem; object-fit: cover; background: #efefef; }
+    #about { overflow: auto; }
+    ul { line-height: 1.7; }
+    .project-list { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+    .project { background: #f2f5fa; border-radius: 8px; padding: 1rem; flex: 1 1 250px; min-width: 240px; }
+    .project h3 { margin-top: 0.5rem; }
+    #contact ul, #certificates ul, #education ul, #skills ul, #languages ul, #hobbies ul { list-style-type: none; padding: 0; }
+    #contact li, #certificates li, #education li, #skills li, #languages li, #hobbies li { margin-bottom: 0.5rem; }
+    #resume a { display: inline-block; padding: 0.6rem 1.2rem; background: #3949ab; color: #fff; border-radius: 6px; text-decoration: none; margin-top: 0.5rem; }
+    #resume a:hover { background: #222; }
+    footer { text-align: center; padding: 1rem 0; background: #c5cae9; color: #333; font-size: 1rem; margin-top: 2rem; }
+    @media (max-width:600px) {
+      .project-list { flex-direction: column; }
+      .profile-img { float: none; display: block; margin: 0 auto 1rem auto; }
+      section { padding: 1rem 0.5rem;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>Bhuvanesh Paruchuri</h1>
+    <p class="tagline">Aspiring Web Developer | AI & Data Science Enthusiast</p>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <img src="C:\Users\bhuvi\Downloads\profile.jpg.jpeg" alt="Bhuvanesh Paruchuri" class="profile-img">
+    <div class="bio">
+      <h2>About Me</h2>
+      <p>
+        I am a B.Tech graduating student from Veltech University, Chennai, passionate about web development, Artificial Intelligence, and Data Science. I aim to contribute to real-world projects using my knowledge of HTML, CSS, JavaScript, and modern technologies, while continuously learning and improving as a developer.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>Veltech University, Chennai</strong> — B.Tech in AI & Data Science, GPA: 8.6 (2022–2026)</li>
+      <li><strong>Sri Chaitanya Junior College, Khammam</strong> — MPC, 89.7% (2020–2022)</li>
+      <li><strong>Sri Chaitanya School, Madhira</strong> — TSSSC Board, 100% (2019–2020)</li>
+    </ul>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+      <li><strong>Databases:</strong> MySQL</li>
+      <li><strong>Programming:</strong> C, Java, SQL</li>
+      <li><strong>Tools:</strong> Google Collaboratory, MySQL, Jupyter Notebook, VS Code, Dev C++, Eclipse IDE</li>
+      <li><strong>Others:</strong> Git/GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project">
+        <h3>Predicting Crop Diseases using AI/ML</h3>
+        <p>
+          Built a CNN model using TensorFlow and Keras to detect plant diseases from images (90%+ accuracy). Trained on 80,000+ images with OpenCV preprocessing. Developed/tested on Google Colab to support real-world farming.
+        </p>
+      </div>
+      <div class="project">
+        <h3>Agricultural Commodity Price Forecasting using ML</h3>
+        <p>
+          Used ML models (Linear Regression, Decision Trees, XGBoost) to predict crop prices with historical data. Utilized Python libraries (scikit-learn, XGBoost, pandas, matplotlib) to improve price forecasting for farmers.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <ul>
+      <li>Introduction to Java - Infosis SpringBoard</li>
+      <li>Power BI Workshop - OfficeMaster</li>
+    </ul>
+  </section>
+
+  <!-- Resume Download Section -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <a href="BHUVANESH-7.pdf" download>Download My Resume (PDF)</a>
+  </section>
+
+  <!-- Languages Section -->
+  <section id="languages">
+    <h2>Languages Known</h2>
+    <ul>
+      <li>Telugu – Native</li>
+      <li>English – Fluent</li>
+      <li>Hindi – Basic</li>
+    </ul>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies">
+    <h2>Hobbies</h2>
+    <ul>
+      <li>Playing Cricket</li>
+      <li>Photography</li>
+      <li>Solving Sudoku puzzles</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>Email: <a href="mailto:bhuviparuchuri@gmail.com">bhuviparuchuri@gmail.com</a></li>
+      <li>Phone: +91 9346270671</li>
+      <li>GitHub: <a href="https://github.com/bhuvaneshparuchuri" target="_blank">bhuvaneshparuchuri</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Bhuvanesh Paruchuri. All rights reserved.
+  </footer>
+</body>
+</html>
